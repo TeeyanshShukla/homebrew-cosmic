@@ -1,15 +1,15 @@
 class Cosmic < Formula
   desc "Cosmic AI local agent CLI"
   homepage "https://github.com/TeeyanshShukla/Cosmic"
-  version "1.0.1"
+  version "1.0.2"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/TeeyanshShukla/Cosmic/releases/download/v#{version}/cosmic-darwin-arm64.tar.gz"
-      sha256 "5bf741638a5334ddf1739979ab26789cf60a9d359cb3b86d39e304f7f7632586"
+      sha256 "8c6ac3b3987b2716dd477a50f29395be8596b31884ed4dd7e24b62e7f5b4285b"
     else
       url "https://github.com/TeeyanshShukla/Cosmic/releases/download/v#{version}/cosmic-darwin-x64.tar.gz"
-      sha256 "f81b2d182d0b73308269187409284eac277de1eaff358e4d067960c3539e3b9b"
+      sha256 "bd1bd3f4668b1fd78cc5958ecd243f42db942759f36b99f8b185c1014facdf22"
     end
   end
 
